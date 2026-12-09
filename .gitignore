@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# AWR Microwave Office view state and temporary data
+*.vin
+DATA_SETS/
+TEMP/
+
+# Generated next to the scripts in part 2 (copies used in the README are in figures/)
+02_impedance_matching_240ohm/kart_*.png
+02_impedance_matching_240ohm/smith_*.svg
